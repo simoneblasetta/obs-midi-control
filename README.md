@@ -1,9 +1,9 @@
-﻿# OBS MIDI Control
+# OBS MIDI Control
 
 **A multi-device MIDI controller for OBS Studio.** Map MIDI pads, buttons, knobs and faders to OBS scenes, hotkeys, audio controls and source visibility. Configure independent layouts and mappings for multiple controllers, then save and transfer complete profiles.
 
 **Current development version:** `0.1.12`
-**Application:** Electron Â· React Â· TypeScript Â· Vite
+**Application:** Electron · React · TypeScript · Vite
 **OBS integration:** obs-websocket v5
 **MIDI integration:** Web MIDI API (Chromium/Electron)
 
@@ -43,7 +43,7 @@ The application includes 15 starting presets:
 - **Korg:** nanoKONTROL2.
 - **Native Instruments:** Maschine Mikro MK3.
 
-A custom layout can be created on a 10-column Ã— 20-row grid. Pads, buttons, knobs, faders and sliders can be arranged and repositioned. Faders and sliders support horizontal or vertical orientation.
+A custom layout can be created on a 10-column × 20-row grid. Pads, buttons, knobs, faders and sliders can be arranged and repositioned. Faders and sliders support horizontal or vertical orientation.
 
 Presets describe the physical control layout; actual MIDI note and CC numbers can vary with device mode and configuration. Use **Learn** to capture the real MIDI message from the connected hardware.
 
@@ -103,7 +103,7 @@ The first launch may display a Windows SmartScreen warning if the executable is 
 Clone the repository and install dependencies:
 
 ```bash
-git clone https://github.com/simoneblasetta/obs-midi-control
+git clone https://github.com/simoneblasetta/obs-midi-control.git
 cd obs-midi-control
 npm ci
 npm run dev
@@ -114,7 +114,7 @@ The development command starts the TypeScript watcher, Vite development server a
 ## Configure OBS Studio
 
 1. Open OBS Studio.
-2. Go to **Tools â†’ WebSocket Server Settings**.
+2. Go to **Tools → WebSocket Server Settings**.
 3. Enable the WebSocket server.
 4. Note the server port (OBS commonly uses `4455`).
 5. If authentication is enabled, note the password.
@@ -150,8 +150,8 @@ Profiles and application settings are stored locally in Electron's application `
 
 The application stores:
 
-- `profiles/` â€” saved profile JSON files.
-- `settings.json` â€” language preference, last used profile and OBS connection settings. The OBS password is stored as encrypted data when operating-system encryption is available.
+- `profiles/` — saved profile JSON files.
+- `settings.json` — language preference, last used profile and OBS connection settings. The OBS password is stored as encrypted data when operating-system encryption is available.
 
 Profiles can be exported to JSON to create backups or transfer a setup to another computer. MIDI device IDs may differ between computers; if a transferred controller does not reconnect automatically, connect the device and add or reconfigure it in the destination profile.
 
@@ -267,18 +267,18 @@ Copyright (c) 2026 simoneblasetta.
 
 ## Panoramica
 
-**OBS MIDI Control** Ã¨ un'applicazione desktop che permette di controllare OBS Studio tramite controller MIDI. Ãˆ possibile associare pad, pulsanti, manopole e fader alle scene, agli hotkey, ai controlli audio e alla visibilitÃ  delle sorgenti di OBS.
+**OBS MIDI Control** è un'applicazione desktop che permette di controllare OBS Studio tramite controller MIDI. È possibile associare pad, pulsanti, manopole e fader alle scene, agli hotkey, ai controlli audio e alla visibilità delle sorgenti di OBS.
 
-L'applicazione supporta piÃ¹ controller contemporaneamente. Ogni periferica mantiene un layout e un insieme di assegnazioni indipendenti, organizzati all'interno di profili trasferibili in formato JSON.
+L'applicazione supporta più controller contemporaneamente. Ogni periferica mantiene un layout e un insieme di assegnazioni indipendenti, organizzati all'interno di profili trasferibili in formato JSON.
 
-## FunzionalitÃ 
+## Funzionalità
 
 ### MIDI Mapping
 
 - Associazione di messaggi MIDI Note On e Control Change (CC) alle azioni di OBS.
-- ModalitÃ  Learn per rilevare il controllo MIDI premendo un pad o un pulsante oppure ruotando una manopola.
+- Modalità Learn per rilevare il controllo MIDI premendo un pad o un pulsante oppure ruotando una manopola.
 - Supporto multi-controller: ogni periferica conserva layout, mapping e preferenza di uscita MIDI indipendenti.
-- I controller giÃ  configurati si collegano automaticamente quando il relativo ingresso MIDI viene rilevato.
+- I controller già configurati si collegano automaticamente quando il relativo ingresso MIDI viene rilevato.
 - Le nuove periferiche vengono aggiunte dal selettore **Aggiungi controller rilevato**.
 - Il feedback LED opzionale cerca automaticamente un'uscita MIDI corrispondente, riutilizzando prima l'identificativo salvato e poi confrontando identificativo o nome della periferica.
 
@@ -300,9 +300,9 @@ Sono inclusi 15 preset iniziali:
 - **Korg:** nanoKONTROL2.
 - **Native Instruments:** Maschine Mikro MK3.
 
-Ãˆ possibile creare un layout personalizzato su una griglia da 10 colonne Ã— 20 righe, configurando pad, pulsanti, manopole, fader e slider. Fader e slider possono essere orientati orizzontalmente o verticalmente.
+È possibile creare un layout personalizzato su una griglia da 10 colonne × 20 righe, configurando pad, pulsanti, manopole, fader e slider. Fader e slider possono essere orientati orizzontalmente o verticalmente.
 
-I preset rappresentano la disposizione fisica dei controlli: i numeri MIDI effettivi possono variare in base alla modalitÃ  e alla configurazione della periferica. Per creare nuove assegnazioni Ã¨ consigliato utilizzare **Learn**.
+I preset rappresentano la disposizione fisica dei controlli: i numeri MIDI effettivi possono variare in base alla modalità e alla configurazione della periferica. Per creare nuove assegnazioni è consigliato utilizzare **Learn**.
 
 ### Profili
 
@@ -318,7 +318,7 @@ I preset rappresentano la disposizione fisica dei controlli: i numeri MIDI effet
 - Collegamento a OBS tramite WebSocket.
 - Salvataggio automatico dell'indirizzo WebSocket e della password quando viene avviata la connessione.
 - Su Windows, la password viene cifrata tramite Electron `safeStorage`, utilizzando il meccanismo di protezione delle credenziali del sistema operativo.
-- Le credenziali vengono ripristinate nel modulo OBS Setup all'avvio successivo. La connessione a OBS non viene avviata automaticamente: Ã¨ necessario premere **Collega OBS**.
+- Le credenziali vengono ripristinate nel modulo OBS Setup all'avvio successivo. La connessione a OBS non viene avviata automaticamente: è necessario premere **Collega OBS**.
 
 ### Lingue
 
@@ -333,13 +333,13 @@ I preset rappresentano la disposizione fisica dei controlli: i numeri MIDI effet
 - Windows 10 o Windows 11 a 64 bit.
 - OBS Studio 28 o successivo, con server OBS WebSocket v5 abilitato.
 - Controller MIDI riconosciuto dal sistema operativo ed esposto come dispositivo MIDI input.
-- L'uscita MIDI Ã¨ facoltativa ed Ã¨ necessaria soltanto per il feedback LED.
+- L'uscita MIDI è facoltativa ed è necessaria soltanto per il feedback LED.
 
 ### Sviluppo da sorgente
 
 - Node.js 20 o successivo (consigliato Node.js 22 LTS).
 - npm.
-- Per creare e verificare la versione portable Windows Ã¨ consigliato utilizzare Windows.
+- Per creare e verificare la versione portable Windows è consigliato utilizzare Windows.
 
 ## Installazione e primo avvio
 
@@ -350,17 +350,17 @@ I preset rappresentano la disposizione fisica dei controlli: i numeri MIDI effet
 3. Avviare OBS Studio se si desidera utilizzare le assegnazioni OBS.
 4. Avviare **OBS MIDI Control**.
 5. Aprire **OBS Setup**, inserire indirizzo e password WebSocket e collegarsi.
-6. In **MIDI Mapping**, aggiungere al profilo il controller rilevato. Le periferiche giÃ  configurate si collegheranno automaticamente.
+6. In **MIDI Mapping**, aggiungere al profilo il controller rilevato. Le periferiche già configurate si collegheranno automaticamente.
 7. Creare le assegnazioni e salvare il profilo.
 
-La prima esecuzione potrebbe mostrare un avviso di Windows SmartScreen se il file non Ã¨ firmato digitalmente. Eseguire esclusivamente versioni provenienti da una fonte attendibile.
+La prima esecuzione potrebbe mostrare un avviso di Windows SmartScreen se il file non è firmato digitalmente. Eseguire esclusivamente versioni provenienti da una fonte attendibile.
 
 ### Avvio da sorgente
 
 Clonare il repository e installare le dipendenze:
 
 ```bash
-git clone https://github.com/simoneblasetta/obs-midi-control
+git clone https://github.com/simoneblasetta/obs-midi-control.git
 cd obs-midi-control
 npm ci
 npm run dev
@@ -371,10 +371,10 @@ Il comando di sviluppo avvia il watcher TypeScript, il server Vite e l'applicazi
 ## Configurazione di OBS Studio
 
 1. Aprire OBS Studio.
-2. Accedere a **Strumenti â†’ Impostazioni WebSocket del server**.
+2. Accedere a **Strumenti → Impostazioni WebSocket del server**.
 3. Abilitare il server WebSocket.
 4. Annotare la porta (OBS utilizza comunemente `4455`).
-5. Se l'autenticazione Ã¨ attiva, annotare la password.
+5. Se l'autenticazione è attiva, annotare la password.
 6. In OBS MIDI Control aprire **OBS Setup** e inserire un indirizzo come:
 
    `ws://127.0.0.1:4455`
@@ -387,7 +387,7 @@ Dopo il collegamento vengono caricati l'elenco delle scene, degli ingressi e deg
 
 1. Collegare la periferica MIDI.
 2. Aprire **MIDI Mapping**. L'applicazione rileva le porte MIDI all'avvio e quando il sistema operativo segnala una variazione dei dispositivi.
-3. Se la periferica Ã¨ giÃ  presente nel profilo attivo, il collegamento viene effettuato automaticamente.
+3. Se la periferica è già presente nel profilo attivo, il collegamento viene effettuato automaticamente.
 4. Per configurare una nuova periferica, selezionarla da **Aggiungi controller rilevato**.
 5. Selezionare la periferica in **Controller attivo** per modificarne layout e assegnazioni.
 6. Scegliere un preset oppure creare un layout personalizzato.
@@ -395,11 +395,11 @@ Dopo il collegamento vengono caricati l'elenco delle scene, degli ingressi e deg
 8. Scegliere l'azione OBS e la relativa destinazione, quindi salvare l'assegnazione.
 9. Salvare il profilo per conservare la configurazione completa.
 
-PiÃ¹ controller configurati possono rimanere collegati contemporaneamente. Cambiare il controller attivo modifica la selezione dell'editor, ma non scollega le altre periferiche.
+Più controller configurati possono rimanere collegati contemporaneamente. Cambiare il controller attivo modifica la selezione dell'editor, ma non scollega le altre periferiche.
 
 ### Feedback LED
 
-Attivare **Feedback LED per i pad mappati** per inviare aggiornamenti LED ai controlli Note On associati a un mapping. Il supporto dipende dalla periferica e dal suo protocollo MIDI LED. L'applicazione cerca automaticamente la relativa uscita MIDI. Se ingresso e uscita espongono nomi differenti, l'associazione automatica potrebbe non riuscire: in questo caso il feedback LED puÃ² non essere disponibile, mentre il mapping MIDI in ingresso continua a funzionare.
+Attivare **Feedback LED per i pad mappati** per inviare aggiornamenti LED ai controlli Note On associati a un mapping. Il supporto dipende dalla periferica e dal suo protocollo MIDI LED. L'applicazione cerca automaticamente la relativa uscita MIDI. Se ingresso e uscita espongono nomi differenti, l'associazione automatica potrebbe non riuscire: in questo caso il feedback LED può non essere disponibile, mentre il mapping MIDI in ingresso continua a funzionare.
 
 ## Profili e archiviazione dei dati
 
@@ -407,8 +407,8 @@ Profili e impostazioni vengono salvati localmente nella directory `userData` di 
 
 L'applicazione conserva:
 
-- `profiles/` â€” file JSON dei profili salvati.
-- `settings.json` â€” lingua, ultimo profilo utilizzato e impostazioni della connessione OBS. La password OBS viene conservata come dato cifrato quando Ã¨ disponibile la protezione del sistema operativo.
+- `profiles/` — file JSON dei profili salvati.
+- `settings.json` — lingua, ultimo profilo utilizzato e impostazioni della connessione OBS. La password OBS viene conservata come dato cifrato quando è disponibile la protezione del sistema operativo.
 
 I profili possono essere esportati in JSON per creare copie di backup o trasferire una configurazione su un altro computer. Gli identificativi MIDI possono cambiare da un computer all'altro: se un controller trasferito non si collega automaticamente, collegarlo e aggiungerlo o riconfigurarlo nel profilo di destinazione.
 
@@ -438,7 +438,7 @@ Creare l'eseguibile portable Windows x64:
 npm run package
 ```
 
-Lâ€™applicazione compilata viene generata in `dist/`. Lâ€™eseguibile portable Windows e lâ€™output di packaging vengono generati in `release/` da electron-builder. Prima di pubblicare una release, generare e verificare l'eseguibile su Windows.
+L’applicazione compilata viene generata in `dist/`. L’eseguibile portable Windows e l’output di packaging vengono generati in `release/` da electron-builder. Prima di pubblicare una release, generare e verificare l'eseguibile su Windows.
 
 ## Struttura del progetto
 
@@ -469,12 +469,12 @@ src/
 - Ricollegare la periferica e utilizzare **Rileva** in MIDI Mapping.
 - Verificare che il sistema operativo riconosca il dispositivo.
 - Chiudere eventuali applicazioni che potrebbero occupare in esclusiva la porta MIDI.
-- Verificare che la periferica esponga una porta MIDI input. Un dispositivo con sola uscita non puÃ² inviare controlli all'applicazione.
+- Verificare che la periferica esponga una porta MIDI input. Un dispositivo con sola uscita non può inviare controlli all'applicazione.
 
 ### Un controller configurato non si collega automaticamente
 
 - Verificare che il controller sia presente nel profilo attivo.
-- Gli identificativi delle porte MIDI possono cambiare dopo modifiche a driver, porte USB o periferiche. Se l'identificativo cambia, aggiungere il dispositivo rilevato al profilo e ricreare o migrare le assegnazioni secondo necessitÃ .
+- Gli identificativi delle porte MIDI possono cambiare dopo modifiche a driver, porte USB o periferiche. Se l'identificativo cambia, aggiungere il dispositivo rilevato al profilo e ricreare o migrare le assegnazioni secondo necessità.
 - Verificare che un'altra applicazione non stia bloccando l'ingresso MIDI.
 
 ### OBS non si collega
@@ -482,24 +482,24 @@ src/
 - Verificare che OBS sia in esecuzione e che il server WebSocket sia abilitato.
 - Controllare indirizzo, porta e password nelle impostazioni del server WebSocket di OBS.
 - Se OBS si trova su un altro computer, utilizzare il relativo indirizzo di rete invece di `127.0.0.1`.
-- Verificare firewall e connettivitÃ  di rete.
+- Verificare firewall e connettività di rete.
 
 ### Il feedback LED non funziona
 
 - Verificare che il feedback LED sia abilitato.
 - Verificare che il controller supporti il protocollo LED MIDI previsto.
 - Alcune periferiche espongono nomi diversi per ingresso e uscita MIDI, impedendo l'associazione automatica dell'uscita.
-- Il mapping MIDI puÃ² continuare a funzionare anche quando l'uscita LED non Ã¨ disponibile.
+- Il mapping MIDI può continuare a funzionare anche quando l'uscita LED non è disponibile.
 
 ### Il profilo precedente non viene ripristinato
 
 - Verificare che il profilo sia stato salvato e sia ancora presente in Profile Settings.
-- Se l'ultimo profilo utilizzato Ã¨ stato eliminato o spostato, l'applicazione carica il profilo predefinito.
+- Se l'ultimo profilo utilizzato è stato eliminato o spostato, l'applicazione carica il profilo predefinito.
 
 ## Sicurezza e privacy
 
 - Le credenziali OBS vengono salvate localmente e non sono inviate a un server del progetto.
-- La password OBS viene cifrata tramite Electron `safeStorage` quando il sistema operativo supporta la funzionalitÃ .
+- La password OBS viene cifrata tramite Electron `safeStorage` quando il sistema operativo supporta la funzionalità.
 - I profili JSON sono locali e possono contenere identificativi dei dispositivi e configurazioni dei mapping. Controllare i file esportati prima di condividerli.
 - Non caricare nel repository pubblico profili personali, credenziali, artefatti di build o impostazioni locali.
 
@@ -507,13 +507,13 @@ src/
 
 Issue e pull request sono benvenute. Prima di aprire una pull request:
 
-1. Descrivere il comportamento atteso e i passaggi per riprodurre il problema o la funzionalitÃ  richiesta.
+1. Descrivere il comportamento atteso e i passaggi per riprodurre il problema o la funzionalità richiesta.
 2. Eseguire `npm ci` e `npm run typecheck`.
 3. Eseguire `npm run build`.
 4. Per modifiche all'integrazione MIDI o OBS, indicare modello della periferica, versione di OBS e ambiente di test.
 
 ## Licenza
 
-OBS MIDI Control Ã¨ distribuito con licenza [MIT](LICENSE).
+OBS MIDI Control è distribuito con licenza [MIT](LICENSE).
 
 Copyright (c) 2026 simoneblasetta.
