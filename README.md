@@ -103,7 +103,7 @@ The first launch may display a Windows SmartScreen warning if the executable is 
 Clone the repository and install dependencies:
 
 ```bash
-git clone <REPOSITORY_URL>
+git clone https://github.com/simoneblasetta/obs-midi-control
 cd obs-midi-control
 npm ci
 npm run dev
@@ -360,7 +360,7 @@ La prima esecuzione potrebbe mostrare un avviso di Windows SmartScreen se il fil
 Clonare il repository e installare le dipendenze:
 
 ```bash
-git clone <URL_DEL_REPOSITORY>
+git clone https://github.com/simoneblasetta/obs-midi-control
 cd obs-midi-control
 npm ci
 npm run dev
