@@ -1,6 +1,7 @@
 {
   "name": "obs-midi-control",
   "version": "0.1.12",
+  "author": "Simone Blasetta",
   "private": true,
   "description": "Multi-device MIDI controller for OBS Studio with independent per-controller layouts and mappings",
   "keywords": [
