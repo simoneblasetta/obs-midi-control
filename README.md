@@ -1,4 +1,5 @@
 # OBS MIDI Control
+<img width="1890" height="988" alt="image" src="https://github.com/user-attachments/assets/e235d70e-0e40-4852-9276-dfb98111d0f5" />
 
 **A multi-device MIDI controller for OBS Studio.** Map MIDI pads, buttons, knobs and faders to OBS scenes, hotkeys, audio controls and source visibility. Configure independent layouts and mappings for multiple controllers, then save and transfer complete profiles.
 
@@ -45,6 +46,9 @@ The application includes 15 starting presets:
 
 A custom layout can be created on a 10-column × 20-row grid. Pads, buttons, knobs, faders and sliders can be arranged and repositioned. Faders and sliders support horizontal or vertical orientation.
 
+![Custom Grid](https://github.com/user-attachments/assets/b15224fe-a257-471f-82cb-a7e11cb3126b)
+
+
 Presets describe the physical control layout; actual MIDI note and CC numbers can vary with device mode and configuration. Use **Learn** to capture the real MIDI message from the connected hardware.
 
 ### Profiles
@@ -57,6 +61,8 @@ Presets describe the physical control layout; actual MIDI note and CC numbers ca
 - Import validation checks the profile structure, MIDI controls, mappings and layout elements. Importing a profile with a duplicate name creates a new name rather than overwriting the existing profile.
 
 ### OBS connection settings
+
+<img width="1814" height="580" alt="image" src="https://github.com/user-attachments/assets/22cf153b-0252-492c-8534-0e236e9bb952" />
 
 - Connect to OBS through its WebSocket server.
 - The WebSocket address and password are saved when the user connects.
